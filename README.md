@@ -2,7 +2,21 @@
 
 一个面向 DeepSeek Harness（DSH）的物理实验报告 skill。它把“原始数据照片 → 数据转录 → 计算与复核 → 网页填写 → 提交前确认”组织成可重复的流程。
 
+> **限定网站：本 skill 只适用于 [`http://aryun.ustcori.com:9092/ReportStudent/SStartPage/SShouYe`](http://aryun.ustcori.com:9092/ReportStudent/SStartPage/SShouYe) 对应的“科大奥锐物理虚拟仿真实验中心”。** 其他实验网站、其他学校或厂商的平台、其他部署地址均不适用于当前版本；即使界面相似，也不能直接套用，需另行核实和适配。
+
 > 这个 skill 不会替你编造实验数据、实验现象、手写过程或签名，也不会跳过最终提交确认。
+
+## 限定网站界面预览
+
+**登录页**
+
+![科大奥锐物理虚拟仿真实验中心登录页](docs/screenshots/01-login.png)
+
+**登录后的“仿真实验”列表页**
+
+![仿真实验列表页](docs/screenshots/02-simulation-list.png)
+
+以上截图仅用于展示本 skill 已适配的限定站点；实际页面可能更新，使用时以当前页面为准。
 
 ## 它能做什么
 
@@ -64,7 +78,7 @@ Expand-Archive .\dsh-physics-lab-report-main.zip -DestinationPath "$HOME\.dsh\sk
 
 ## 当前覆盖范围
 
-- 站点：科大奥锐物理虚拟仿真实验网站（登录后进入“仿真实验”）。
+- 限定站点：`http://aryun.ustcori.com:9092` 的“科大奥锐物理虚拟仿真实验中心”（`/ReportStudent/`），入口为 `/ReportStudent/SStartPage/SShouYe`。其他实验网站不适用。
 - 已实查实验卡：**干涉法测微小量（牛顿环）**，包含报告栏目、数据表结构、曲率半径公式和不确定度计算方式。
 - 站点 UI 和实验模板可能更新；每次使用时应以当前页面为准。没有实验卡的新实验会先读取当前页面和指导书，再处理。
 
@@ -95,6 +109,8 @@ physics-lab-report/
 - `scripts/lab_calc.py`：均值、标准差、A 类不确定度、相对不确定度合成、线性拟合等通用辅助；不会代替课程规定。
 
 此仓库本身就是一个 DSH 用户级 skill 目录，根目录的 `SKILL.md` 是入口。
+
+`docs/screenshots/` 存放限定站点的界面预览截图，仅用于 README 展示。
 
 ## 参与贡献
 
