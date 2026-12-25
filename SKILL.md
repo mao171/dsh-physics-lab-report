@@ -1,11 +1,18 @@
 ---
 name: physics-lab-report
-description: 用于在科大奥锐物理虚拟仿真实验网站填写物理实验报告：整理用户提供的数据表照片、选择正确实验、计算并填写、复核，并在用户确认后提交。遇到缺失或矛盾的数据、签字材料、未知公式和最终提交时先询问；不得编造原始数据或签名。
+description: 仅限 http://aryun.ustcori.com:9092/ReportStudent/SStartPage/SShouYe 的科大奥锐物理虚拟仿真实验中心（其他实验网站不适用）：根据用户数据照片转录、计算、填写并复核物理实验报告；缺材料先问，不编造，提交前须确认。
 ---
 
 # 物理实验报告
 
 本 skill 把一次实验报告填写变成可复核的流程。已有站点知识只是上次查看的快照；每次以当前页面为准。不要把上一次实验的公式、字段或答案直接套用到本次。
+
+## 限定网站（先核对）
+
+- 只适用于 **`http://aryun.ustcori.com:9092/ReportStudent/SStartPage/SShouYe`** 对应的“科大奥锐物理虚拟仿真实验中心”。站点实查记录只覆盖这个部署地址的 `/ReportStudent/` 页面。
+- **不适用于其他实验网站**：包括其他学校或厂商的仿真实验系统、同一厂商的其他部署地址、其他端口，或仅界面相似但 URL 不同的网站。也不要把这个 skill 当作通用公式库来用于线上/线下其他实验报告。
+- 如果用户给的网址、重定向结果或当前页面域名/路径前缀不符：停止站点操作，说明此 skill 仅适配这一站点；需要先由用户确认适配并重新查看实际页面，不能凭相似界面套用本站点地图或实验卡。
+- 在本限定站点内，每次仍要核对当前实验名称和报告模板；站点 UI/要求变化时以当前页面为准。
 
 先读 `references/site-map.md`。若 `references/experiments/` 有对应实验卡，也读它；没有对应实验卡时按当前报告页记录，不要猜。所有路径均相对于本 skill 的目录。
 
@@ -76,7 +83,7 @@ description: 用于在科大奥锐物理虚拟仿真实验网站填写物理实�
 ## 资源
 
 - `references/site-map.md`：实查的站点入口、报告列表、编辑器按钮和已知限制。
-- `references/experiments/interference-small-quantity.md`：干涉法测微小量（牛顿环）的报告模板观察记录，尚待真实数据填写验证。
+- `references/experiments/interference-small-quantity.md`：干涉法测微小量（牛顿环）的报告模板、公式和一次实际填写记录（签名附件仍待补）。
 - `templates/data-intake.md`：数据转录、缺失项和待确认项。
 - `templates/field-map.md`：报告栏目与计算来源对应。
 - `templates/pre-submit-checklist.md`：提交前核对。
