@@ -1,5 +1,6 @@
 # 科大奥锐物理虚拟仿真实验网站：实查记录
 
+- **限定范围：只适用于 `http://aryun.ustcori.com:9092/ReportStudent/` 下的“科大奥锐物理虚拟仿真实验中心”。其他实验网站、其他学校或厂商的平台、其他部署地址不适用。**
 - 最后核对：2026-12-25，通过用户已登录的 Edge 窗口只读查看。
 - 站点根地址：`http://aryun.ustcori.com:9092`
 - 首页路径：`/ReportStudent/SStartPage/SShouYe`
